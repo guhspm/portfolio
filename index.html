@@ -582,37 +582,48 @@ footer .foot-cta{position:relative}
  .sv-list li.act{opacity:1}
 }
 @media(max-width:999px) and (prefers-reduced-motion:reduce){.dq-card,.sv-card{transition:opacity .4s ease}}
-/* v7 · gestão de redes */
+/* v7.1 · gestão de redes */
 .redes{padding:96px 0 104px}
-.redes-sub{max-width:560px;margin:22px 0 56px;color:rgba(255,255,255,.74);font-size:17px}
-.rd-list{list-style:none;display:grid;gap:28px}
-.rd{display:grid;grid-template-columns:1fr;gap:22px;align-items:start;padding:22px;border:1px solid rgba(255,255,255,.12);border-radius:22px;background:rgba(255,255,255,.035)}
-.rd-phone{position:relative;width:min(62%,220px)}.rd-duo{width:min(86%,320px)}@media(min-width:720px){.rd-phone,.rd-duo{width:auto}}
-.rd-duo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.rd-scr{position:relative;aspect-ratio:590/1280;border-radius:22px;overflow:hidden;background:#3a2549;border:5px solid #120a18;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.rd-duo .rd-scr{border-radius:16px;border-width:4px}
-.rd-scr::before{content:attr(data-h);position:absolute;inset:0;display:grid;place-items:center;padding:10px;text-align:center;font-size:11px;font-weight:600;letter-spacing:.04em;color:rgba(255,255,255,.55)}
-.rd-scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}.rd-scr.cyc img{opacity:0;transition:opacity .8s cubic-bezier(.23,1,.32,1)}.rd-scr.cyc img.on{opacity:1}
-.rd-txt h3{font-family:var(--display);font-weight:900;font-size:clamp(28px,4vw,40px);line-height:.95;letter-spacing:-.035em;text-transform:lowercase;margin:10px 0 12px}
+.redes-sub{max-width:560px;margin:22px 0 48px;color:rgba(255,255,255,.74);font-size:17px}
+.rd-list{list-style:none;display:grid;gap:20px}
+.rd{display:flex;flex-direction:column;border:1px solid rgba(255,255,255,.12);border-radius:22px;background:rgba(255,255,255,.04);overflow:hidden}
+.rd-vis{position:relative;padding:22px 22px 0;background:linear-gradient(180deg,rgba(201,184,232,.10),rgba(201,184,232,0))}
+.rd-br{border-radius:12px 12px 0 0;overflow:hidden;background:#fff;box-shadow:0 -1px 0 rgba(255,255,255,.08),0 24px 50px -20px rgba(0,0,0,.5)}
+.rd-br .bar{height:26px;display:flex;align-items:center;gap:5px;padding:0 10px;background:#F3F1F5;border-bottom:1px solid #E8E4EE}
+.rd-br .bar i{width:8px;height:8px;border-radius:50%;background:#D6D1DC}
+.rd-br .bar span{margin-left:8px;font-size:10.5px;color:#6B6474;background:#fff;border-radius:6px;padding:1px 9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:70%}
+.rd-br img{display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;object-position:top}
+.rd-cover{padding:0}
+.rd-cover img{display:block;width:100%;aspect-ratio:16/9;height:auto;object-fit:cover}
+.rd-logo{position:absolute;left:34px;bottom:-26px;width:64px;height:64px;border-radius:16px;background:#fff;display:grid;place-items:center;padding:9px;box-shadow:0 10px 24px rgba(0,0,0,.35);border:3px solid var(--berinjela,#2B1838)}
+.rd-logo img{max-width:100%;max-height:100%;object-fit:contain}
+.rd-logo-app{padding:0;overflow:hidden}.rd-logo-app img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
+.rd-txt{padding:26px 24px 26px}
+.rd-vis:has(.rd-logo)+.rd-txt{padding-top:42px}
+.rd-txt h3{font-family:var(--display);font-weight:900;font-size:clamp(28px,3.4vw,38px);line-height:.95;letter-spacing:-.035em;text-transform:lowercase;margin:10px 0 12px}
 .rd-txt h3 em.s{text-transform:none}
-.rd-txt p{color:rgba(255,255,255,.78);font-size:15.5px;max-width:520px}
+.rd-txt p{color:rgba(255,255,255,.78);font-size:15.5px;max-width:560px}
 .rd-chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 4px}
 .rd-chips span{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:999px;border:1px solid rgba(201,184,232,.35);color:var(--lilas)}
 .rd .case-res{margin:16px 0 4px;display:flex;gap:22px;flex-wrap:wrap}.rd .case-res span{color:#fff}.rd .case-res small{display:block;color:rgba(255,255,255,.66)}
-.rd .links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px}
+.rd .links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px}
 .rd .links a{font-size:14px;font-weight:600;text-decoration:none;color:#fff;border-bottom:1px solid rgba(255,255,255,.35);padding:4px 0}
 .rd .links a.igual{color:var(--lilas);border-color:var(--lilas)}
-.rd-np{grid-template-columns:1fr!important}
-.rd-mais{margin-top:44px;border-top:1px solid rgba(255,255,255,.16);padding-top:22px}
-.rd-mais ul{list-style:none;display:grid;gap:0}
-.rd-mais li{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1)}
-.rd-mais li b{font-weight:700;min-width:150px}
-.rd-mais li span{color:rgba(255,255,255,.7);font-size:15px;flex:1}
-.rd-mais li a{color:var(--lilas);font-weight:600;text-decoration:none;font-size:14px}
-@media(min-width:720px){.rd{grid-template-columns:200px 1fr;gap:30px;padding:28px}}
-@media(min-width:1100px){.rd-list{grid-template-columns:1fr 1fr}.rd{grid-template-columns:190px 1fr}}
-@media(hover:hover) and (pointer:fine){.rd{transition:border-color .25s,transform .35s cubic-bezier(.23,1,.32,1)}.rd:hover{border-color:rgba(201,184,232,.45);transform:translateY(-3px)}.rd .links a:hover{border-color:#fff}}
+.rd-sm{background:transparent}
+@media(min-width:900px){.rd-list{grid-template-columns:1fr 1fr;gap:24px}.rd-txt{padding:30px 30px 30px}.rd-vis{padding:28px 28px 0}.rd-cover{padding:0}.rd-logo{left:42px}}
+@media(hover:hover) and (pointer:fine){.rd{transition:border-color .25s,transform .35s cubic-bezier(.23,1,.32,1)}.rd:hover{border-color:rgba(201,184,232,.45);transform:translateY(-3px)}.rd .links a:hover{border-color:#fff}.rd-br img,.rd-cover img{transition:transform .6s cubic-bezier(.23,1,.32,1)}.rd:hover .rd-br img,.rd:hover .rd-cover img{transform:scale(1.02)}}
 @media(prefers-reduced-motion:reduce){.rd,.rd:hover{transition:none;transform:none}}
+/* v7.1 · vídeos em celular */
+.videos{padding:96px 0 104px;background:#fff}
+.videos-sub{max-width:520px;margin:22px 0 48px;font-size:17px;color:var(--gray,#6B6474)}
+.vp-list{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:min(52vw,230px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;margin:0;scrollbar-width:none}
+.vp-list::-webkit-scrollbar{display:none}
+.vp{scroll-snap-align:start}
+.vp-phone{position:relative;aspect-ratio:9/19.5;border-radius:34px;background:#17121B;padding:8px;box-shadow:0 30px 50px -28px rgba(43,24,56,.55),inset 0 0 0 1.5px #3a2f42}
+.vp-phone::before{content:"";position:absolute;top:15px;left:50%;transform:translateX(-50%);width:30%;height:18px;border-radius:999px;background:#17121B;z-index:2}
+.vp-phone video{display:block;width:100%;height:100%;object-fit:cover;border-radius:27px;background:#2B1838}
+.vp p{margin-top:14px;font-size:14px;line-height:1.35}.vp p b{display:block;font-weight:700;color:var(--berinjela,#2B1838)}.vp p span{color:var(--gray,#6B6474)}
+@media(min-width:1000px){.vp-list{grid-auto-flow:row;grid-template-columns:repeat(6,1fr);overflow:visible;padding:6px 0 0;margin:0}}
 </style>
 </head>
 <body>
@@ -622,7 +633,7 @@ footer .foot-cta{position:relative}
 <a class="diag" href="https://wa.me/5531984783473?text=Oi%21%20Quero%20falar%20sobre%20o%20marketing%20da%20minha%20empresa." target="_blank"><span class="diag-pill">Plano grátis</span><span class="diag-txt">A gente olha redes, site e Google da sua empresa e monta o plano.</span><span class="diag-go">Quero o meu →</span></a>
 <div class="wrap">
   <a href="#topo" aria-label="Inside.co, voltar ao topo"><img class="logo" src="logo-inside.png" alt="Inside.co" width="128" height="28"></a>
-  <nav class="nav"><a href="#redes">Redes sociais</a><a href="#cases">Sites</a><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#previa">Como começa</a><a href="#contato">Contato</a></nav>
+  <nav class="nav"><a href="#redes">Redes sociais</a><a href="#videos">Vídeos</a><a href="#cases">Sites</a><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#previa">Como começa</a><a href="#contato">Contato</a></nav>
   <a class="top-cta" href="#contato">Contato</a>
 </div></header>
 <main>
@@ -651,40 +662,47 @@ footer .foot-cta{position:relative}
   <h2 class="h2">empresas que a gente <em class="s">cuida</em> hoje.</h2>
   <p class="redes-sub rv">O dia a dia das redes junto com anúncio, site e Google. Cada empresa com o pacote que faz sentido pra ela, e um só responsável por tudo.</p>
   <ul class="rd-list">
-    <li class="rd rv"><div class="rd-phone"><div class="rd-scr cyc" data-h="@sommobeautyhouse"><img class="on" src="video-sommo1.webp" alt="Frame de vídeo gravado na Sommo Beauty House" width="590" height="1049" loading="lazy"><img src="video-sommo4.webp" alt="" width="590" height="1049" loading="lazy"><img src="video-sommo10.webp" alt="" width="590" height="1049" loading="lazy"><img src="video-sommo19.webp" alt="" width="590" height="1049" loading="lazy"><img src="video-sommo20.webp" alt="" width="590" height="1049" loading="lazy"><img src="video-sommo22.webp" alt="" width="590" height="1049" loading="lazy"><img src="video-sommo29.webp" alt="" width="590" height="1049" loading="lazy"></div></div>
+    <li class="rd rv"><div class="rd-vis rd-cover"><img src="sommo-capa.webp" alt="Logo da Sommo Beauty House sobre foto do salão" width="1200" height="630" loading="lazy"></div>
       <div class="rd-txt"><span class="tagc">Salão de beleza · BH</span><h3>Sommo <em class="s">Beauty House</em></h3>
       <p>Marketing completo do salão: gravação no salão toda semana, post de segunda a sábado, stories todo dia e anúncio no Meta. Também fizemos o site novo, a página de links da bio e o Google Empresas.</p>
       <div class="rd-chips"><span>Instagram</span><span>Vídeo</span><span>Tráfego</span><span>Site</span><span>Google Empresas</span></div>
-      <div class="links"><a href="https://www.instagram.com/sommobeautyhouse/" target="_blank">Instagram →</a><a href="https://sommobeautyhouse.com.br/" target="_blank">Ver site →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20da%20Sommo%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank">Quero igual →</a></div></div></li>
-    <li class="rd rv"><div class="rd-phone"><div class="rd-scr cyc" data-h="@barbearialpbh"><img class="on" src="social-lp.webp" alt="Print do Instagram da LP Barbearia" width="590" height="1280" loading="lazy"><img src="video-lpbf15.webp" alt="" width="590" height="1049" loading="lazy"><img src="video-lpdep3.webp" alt="" width="590" height="1049" loading="lazy"></div></div>
+      <div class="links"><a href="https://sommobeautyhouse.com.br/" target="_blank" rel="noopener">Ver site →</a><a href="https://www.instagram.com/sommobeautyhouse/" target="_blank" rel="noopener">Instagram →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20da%20Sommo%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank" rel="noopener">Quero igual →</a></div></div></li>
+    <li class="rd rv"><div class="rd-vis"><div class="rd-br"><div class="bar"><i></i><i></i><i></i><span>barbearialp.com.br</span></div><img src="case-lp.webp" alt="Site da LP Barbearia" width="1000" height="457" loading="lazy"></div><span class="rd-logo"><img src="lp-logo.png" alt="Logo da LP Barbearia" loading="lazy"></span></div>
       <div class="rd-txt"><span class="tagc">Barbearia · 2 unidades em BH</span><h3>LP <em class="s">Barbearia</em></h3>
       <p>Pauta semanal, 8 vídeos por mês gravados nas unidades, artes e stories. Site novo, linktree que abre o app certo e página que ensina a agendar.</p>
       <div class="rd-chips"><span>Instagram</span><span>Vídeo</span><span>Site</span><span>App</span></div>
       <div class="case-res"><span>+73%<small>alcance no 1º mês</small></span><span>64 → 311<small>cliques no link da bio</small></span></div>
-      <div class="links"><a href="https://www.instagram.com/barbearialpbh/" target="_blank">Instagram →</a><a href="https://barbearialp.com.br/" target="_blank">Ver site →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20da%20LP%20Barbearia%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank">Quero igual →</a></div></div></li>
-    <li class="rd rv"><div class="rd-phone"><div class="rd-scr" data-h="selectusimports.pages.dev"><img src="social-selectus.webp" alt="Site da Selectus Imports no celular" width="590" height="1280" loading="lazy" ></div></div>
+      <div class="links"><a href="https://barbearialp.com.br/" target="_blank" rel="noopener">Ver site →</a><a href="https://www.instagram.com/barbearialpbh/" target="_blank" rel="noopener">Instagram →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20da%20LP%20Barbearia%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank" rel="noopener">Quero igual →</a></div></div></li>
+    <li class="rd rv"><div class="rd-vis"><div class="rd-br"><div class="bar"><i></i><i></i><i></i><span>selectusimports.pages.dev</span></div><img src="case-selectus.webp" alt="Site da Selectus Imports" width="1000" height="625" loading="lazy"></div><span class="rd-logo rd-logo-app"><img src="selectus-icone.webp" alt="Ícone da Selectus Imports" loading="lazy"></span></div>
       <div class="rd-txt"><span class="tagc">iPhone sob encomenda · BH e Contagem</span><h3><em class="s">Selectus</em> Imports</h3>
       <p>A operação inteira pro lançamento: site, catálogo animado, página de links, painel de vendas com calculadora de cartão e automações que atualizam preços sozinhas. No Instagram, carrosséis fixados, destaques, 216 figurinhas pros stories e vídeos de dica.</p>
       <div class="rd-chips"><span>Instagram</span><span>Site</span><span>Catálogo</span><span>Automação</span></div>
-      <div class="links"><a href="https://selectusimports.pages.dev/" target="_blank">Ver site →</a><a href="https://selectusimports.pages.dev/catalogo" target="_blank">Catálogo →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20da%20Selectus%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank">Quero igual →</a></div></div></li>
-    <li class="rd rd-np rv">
+      <div class="links"><a href="https://selectusimports.pages.dev/" target="_blank" rel="noopener">Ver site →</a><a href="https://selectusimports.pages.dev/catalogo" target="_blank" rel="noopener">Catálogo →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20da%20Selectus%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank" rel="noopener">Quero igual →</a></div></div></li>
+    <li class="rd rv"><div class="rd-vis"><div class="rd-br"><div class="bar"><i></i><i></i><i></i><span>memorieioficial.com.br</span></div><img src="case-memoriei.webp" alt="Loja virtual da Memoriei" width="1000" height="434" loading="lazy"></div></div>
       <div class="rd-txt"><span class="tagc">Loja de ímãs e bottons</span><h3><em class="s">Memoriei</em></h3>
       <p>Nome e bio novos, padrão visual próprio, posts e vídeos de produção e de Natal, e campanha de vendas pro site. A loja virtual também é nossa.</p>
       <div class="rd-chips"><span>Instagram</span><span>Vídeo</span><span>Tráfego</span><span>Loja</span></div>
-      <div class="links"><a href="https://www.instagram.com/memorieioficial.com.br/" target="_blank">Instagram →</a><a href="https://memorieioficial.com.br/" target="_blank">Ver loja →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20da%20Memoriei%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank">Quero igual →</a></div></div></li>
-    <li class="rd rd-np rv">
+      <div class="links"><a href="https://memorieioficial.com.br/" target="_blank" rel="noopener">Ver loja →</a><a href="https://www.instagram.com/memorieioficial.com.br/" target="_blank" rel="noopener">Instagram →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20da%20Memoriei%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank" rel="noopener">Quero igual →</a></div></div></li>
+    <li class="rd rd-sm rv">
       <div class="rd-txt"><span class="tagc">Loja de cartuchos e toner</span><h3>Centro <em class="s">Cartuchos</em></h3>
       <p>Perfil repaginado, Reels gravados com a dona, artes do mês e stories, com a gente postando. Anúncio no Meta levando conversa direto pro WhatsApp da loja.</p>
       <div class="rd-chips"><span>Instagram</span><span>Artes</span><span>Tráfego</span><span>Site</span></div>
-      <div class="links"><a href="https://www.instagram.com/centrocartuchos/" target="_blank">Instagram →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20do%20Centro%20Cartuchos%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank">Quero igual →</a></div></div></li>
-    <li class="rd rd-np rv">
+      <div class="links"><a href="https://www.instagram.com/centrocartuchos/" target="_blank" rel="noopener">Instagram →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20do%20Centro%20Cartuchos%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank" rel="noopener">Quero igual →</a></div></div></li>
+    <li class="rd rd-sm rv">
       <div class="rd-txt"><span class="tagc">Perfil pessoal · donos da LP</span><h3>Sócios da <em class="s">LP</em></h3>
       <p>Os perfis pessoais dos dois sócios: 30 vídeos por mês pra cada um, com roteiro, gravação e edição. Um fala da operação da barbearia, o outro dos números do negócio.</p>
       <div class="rd-chips"><span>Roteiro</span><span>Gravação</span><span>Edição</span></div>
-      <div class="links"><a href="https://www.instagram.com/pedroarturlp/" target="_blank">@pedroarturlp →</a><a href="https://www.instagram.com/renato_rsr/" target="_blank">@renato_rsr →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20dos%20s%C3%B3cios%20da%20LP%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank">Quero igual →</a></div></div></li>
+      <div class="links"><a href="https://www.instagram.com/pedroarturlp/" target="_blank" rel="noopener">@pedroarturlp →</a><a href="https://www.instagram.com/renato_rsr/" target="_blank" rel="noopener">@renato_rsr →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20dos%20s%C3%B3cios%20da%20LP%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank" rel="noopener">Quero igual →</a></div></div></li>
   </ul>
 </div></section>
 
+<!-- VÍDEOS (v7.1 · 10/12) -->
+<section class="videos" id="videos"><div class="wrap">
+  <div class="corners"><span class="micro">vídeo</span><span class="micro">roteiro · gravação · edição</span></div>
+  <h2 class="h2">vídeo gravado no lugar, <em class="s">editado</em> pra rede.</h2>
+  <p class="videos-sub rv">A gente vai até a empresa, grava e edita. Esses são alguns que estão no ar.</p>
+  <ul class="vp-list"><li class="vp rv"><div class="vp-phone"><video src="clip-sommo.mp4" poster="clip-sommo.webp" muted loop playsinline preload="none" aria-label="Vídeo: Sommo Beauty House, Um dia no salão" width="360" height="640"></video></div><p><b>Sommo Beauty House</b><span>Um dia no salão</span></p></li><li class="vp rv"><div class="vp-phone"><video src="clip-lpbf.mp4" poster="clip-lpbf.webp" muted loop playsinline preload="none" aria-label="Vídeo: LP Barbearia, Black Friday" width="360" height="640"></video></div><p><b>LP Barbearia</b><span>Black Friday</span></p></li><li class="vp rv"><div class="vp-phone"><video src="clip-pedro.mp4" poster="clip-pedro.webp" muted loop playsinline preload="none" aria-label="Vídeo: Pedro · sócio da LP, Bastidor da gestão" width="360" height="640"></video></div><p><b>Pedro · sócio da LP</b><span>Bastidor da gestão</span></p></li><li class="vp rv"><div class="vp-phone"><video src="clip-selectus.mp4" poster="clip-selectus.webp" muted loop playsinline preload="none" aria-label="Vídeo: Selectus Imports, Vídeo de dica" width="360" height="640"></video></div><p><b>Selectus Imports</b><span>Vídeo de dica</span></p></li><li class="vp rv"><div class="vp-phone"><video src="clip-lpdep.mp4" poster="clip-lpdep.webp" muted loop playsinline preload="none" aria-label="Vídeo: LP Barbearia, Depoimento de cliente" width="360" height="640"></video></div><p><b>LP Barbearia</b><span>Depoimento de cliente</span></p></li><li class="vp rv"><div class="vp-phone"><video src="clip-funk.mp4" poster="clip-funk.webp" muted loop playsinline preload="none" aria-label="Vídeo: Pedro · sócio da LP, Opinião" width="360" height="640"></video></div><p><b>Pedro · sócio da LP</b><span>Opinião</span></p></li></ul>
+</div></section>
 
 <!-- PRÉVIA GRÁTIS -->
 <section class="previa" id="previa"><div class="wrap">
@@ -815,7 +833,7 @@ function cycler(box,ms,onChange){var imgs=box.querySelectorAll('img'),i=0,t=null
  vis(box,function(v){inV=v;v?run():stop()});document.addEventListener('visibilitychange',function(){document.hidden?stop():run()});run()}
 var url=document.querySelector('.s-url');
 var bs=document.querySelector('.s-browser .scr');if(bs)cycler(bs,3400,function(im){if(url)url.textContent=im.dataset.url});
-var ps=document.querySelector('.s-phone .scr');if(ps)cycler(ps,2900);document.querySelectorAll('.rd-scr.cyc').forEach(function(e,k){setTimeout(function(){cycler(e,3200)},k*700)});
+var ps=document.querySelector('.s-phone .scr');if(ps)cycler(ps,2900);(function(){var vs=document.querySelectorAll('.vp video');if(!vs.length)return;var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm||!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.preload='auto';var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()})},{threshold:.35});vs.forEach(function(v){io.observe(v)})})();
 // cena 3D da capa: mouse + scroll, com amortecimento
 var sc=document.getElementById('scene');
 if(sc&&!RM){var tx=0,ty=0,cx=0,cy=0,sy=0,raf=0,capa=document.querySelector('.capa');
