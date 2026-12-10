@@ -592,7 +592,7 @@ footer .foot-cta{position:relative}
 .rd-scr{position:relative;aspect-ratio:590/1280;border-radius:22px;overflow:hidden;background:#3a2549;border:5px solid #120a18;box-shadow:0 18px 40px rgba(0,0,0,.35)}
 .rd-duo .rd-scr{border-radius:16px;border-width:4px}
 .rd-scr::before{content:attr(data-h);position:absolute;inset:0;display:grid;place-items:center;padding:10px;text-align:center;font-size:11px;font-weight:600;letter-spacing:.04em;color:rgba(255,255,255,.55)}
-.rd-scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.rd-scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}.rd-scr.cyc img{opacity:0;transition:opacity .8s cubic-bezier(.23,1,.32,1)}.rd-scr.cyc img.on{opacity:1}
 .rd-txt h3{font-family:var(--display);font-weight:900;font-size:clamp(28px,4vw,40px);line-height:.95;letter-spacing:-.035em;text-transform:lowercase;margin:10px 0 12px}
 .rd-txt h3 em.s{text-transform:none}
 .rd-txt p{color:rgba(255,255,255,.78);font-size:15.5px;max-width:520px}
@@ -640,7 +640,7 @@ footer .foot-cta{position:relative}
   <div class="stage" aria-hidden="true"><div class="scene" id="scene">
     <div class="s-browser browser"><div class="bar"><i></i><i></i><i></i><span class="s-url">selectusimports.pages.dev</span></div><div class="scr">
       <img class="on" src="case-selectus.webp" alt="" width="1000" height="625" fetchpriority="high" data-url="selectusimports.pages.dev"><img src="case-clubemv.webp" alt="" width="1000" height="431" data-url="clubemv.com.br"><img src="case-kendak.webp" alt="" width="1000" height="457" data-url="kendak.com.br"><img src="case-memoriei.webp" alt="" width="1000" height="434" data-url="memorieioficial.com.br"></div></div>
-    <div class="s-phone"><div class="scr"><img class="on" src="reel-1.webp" alt="" width="450" height="797"><img src="reel-2.webp" alt="" width="450" height="797"><img src="video-3.webp" alt="" width="450" height="797"><img src="video-4.webp" alt="" width="450" height="797"></div></div>
+    <div class="s-phone"><div class="scr"><img class="on" src="reel-1.webp" alt="" width="450" height="797"><img src="reel-2.webp" alt="" width="450" height="797"><img src="video-3.webp" alt="" width="450" height="797"><img src="video-4.webp" alt="" width="450" height="797"><img src="video-5.webp" alt="" width="450" height="797"><img src="video-6.webp" alt="" width="450" height="797"></div></div>
     <div class="s-badge"><img src="gustavo.webp" alt="" width="720" height="900"><span>Gustavo<b>fundador da Inside</b></span></div>
   </div></div>
 </div></section>
@@ -651,12 +651,12 @@ footer .foot-cta{position:relative}
   <h2 class="h2">empresas que a gente <em class="s">cuida</em> hoje.</h2>
   <p class="redes-sub rv">O dia a dia das redes junto com anúncio, site e Google. Cada empresa com o pacote que faz sentido pra ela, e um só responsável por tudo.</p>
   <ul class="rd-list">
-    <li class="rd rd-np rv">
+    <li class="rd rv"><div class="rd-phone"><div class="rd-scr cyc" data-h="@sommobeautyhouse"><img class="on" src="video-sommo22.webp" alt="Frame de vídeo gravado na Sommo Beauty House" width="590" height="1049" loading="lazy"><img src="video-sommo3.webp" alt="" width="590" height="1049" loading="lazy"><img src="video-sommo9.webp" alt="" width="590" height="1049" loading="lazy"></div></div>
       <div class="rd-txt"><span class="tagc">Salão de beleza · BH</span><h3>Sommo <em class="s">Beauty House</em></h3>
       <p>Marketing completo do salão: gravação no salão toda semana, post de segunda a sábado, stories todo dia e anúncio no Meta. Também fizemos o site novo, a página de links da bio e o Google Empresas.</p>
       <div class="rd-chips"><span>Instagram</span><span>Vídeo</span><span>Tráfego</span><span>Site</span><span>Google Empresas</span></div>
       <div class="links"><a href="https://www.instagram.com/sommobeautyhouse/" target="_blank">Instagram →</a><a href="https://sommobeautyhouse.com.br/" target="_blank">Ver site →</a><a class="igual" href="https://wa.me/5531984783473?text=Oi%21%20Vi%20o%20case%20da%20Sommo%20no%20portf%C3%B3lio%20e%20quero%20algo%20parecido." target="_blank">Quero igual →</a></div></div></li>
-    <li class="rd rv"><div class="rd-phone"><div class="rd-scr" data-h="@barbearialpbh"><img src="social-lp.webp" alt="Print do Instagram da LP Barbearia" width="590" height="1280" loading="lazy" ></div></div>
+    <li class="rd rv"><div class="rd-phone"><div class="rd-scr cyc" data-h="@barbearialpbh"><img class="on" src="social-lp.webp" alt="Print do Instagram da LP Barbearia" width="590" height="1280" loading="lazy"><img src="video-lpbf15.webp" alt="" width="590" height="1049" loading="lazy"><img src="video-lpdep3.webp" alt="" width="590" height="1049" loading="lazy"></div></div>
       <div class="rd-txt"><span class="tagc">Barbearia · 2 unidades em BH</span><h3>LP <em class="s">Barbearia</em></h3>
       <p>Pauta semanal, 8 vídeos por mês gravados nas unidades, artes e stories. Site novo, linktree que abre o app certo e página que ensina a agendar.</p>
       <div class="rd-chips"><span>Instagram</span><span>Vídeo</span><span>Site</span><span>App</span></div>
@@ -815,7 +815,7 @@ function cycler(box,ms,onChange){var imgs=box.querySelectorAll('img'),i=0,t=null
  vis(box,function(v){inV=v;v?run():stop()});document.addEventListener('visibilitychange',function(){document.hidden?stop():run()});run()}
 var url=document.querySelector('.s-url');
 var bs=document.querySelector('.s-browser .scr');if(bs)cycler(bs,3400,function(im){if(url)url.textContent=im.dataset.url});
-var ps=document.querySelector('.s-phone .scr');if(ps)cycler(ps,2900);
+var ps=document.querySelector('.s-phone .scr');if(ps)cycler(ps,2900);document.querySelectorAll('.rd-scr.cyc').forEach(function(e,k){setTimeout(function(){cycler(e,3200)},k*700)});
 // cena 3D da capa: mouse + scroll, com amortecimento
 var sc=document.getElementById('scene');
 if(sc&&!RM){var tx=0,ty=0,cx=0,cy=0,sy=0,raf=0,capa=document.querySelector('.capa');
