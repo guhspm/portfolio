@@ -126,7 +126,8 @@ background:url(gu-hero.webp) 50% 0/cover no-repeat;
 .end-photo{position:absolute;right:0;bottom:0;height:100%;width:min(52vw,760px);background:url(gu-apontando.webp) 50% 0/cover;
 -webkit-mask-image:linear-gradient(to right,transparent 0,#000 40%);mask-image:linear-gradient(to right,transparent 0,#000 40%)}
 .end .wrap{position:relative;z-index:2;padding-top:140px;padding-bottom:140px}
-.end h2{font-size:clamp(56px,8vw,128px)}
+.end h2{font-size:clamp(52px,6.4vw,108px);max-width:min(58vw,7.2em)}
+@media (max-width:900px){.end h2{max-width:none}}
 .end p{margin-top:26px;max-width:420px;font:400 18px/1.5 Geist;color:rgba(246,245,241,.78)}
 .end .acts{margin-top:36px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
 .end .lnk{font:500 15px/1 Geist;border-bottom:1px solid rgba(246,245,241,.4);padding-bottom:5px}
@@ -283,7 +284,7 @@ footer .logo{font-size:18px}
 <section class="end dark grain" id="contato">
   <div class="end-photo" aria-hidden="true"></div>
   <div class="wrap">
-    <h2 class="an rv">Bora conversar<br><span class="tarja">sobre o seu negócio?</span></h2>
+    <h2 class="an rv">Bora conversar<br>sobre o seu <span class="tarja">negócio?</span></h2>
     <p class="rv">Me conta rapidinho como tá hoje. Aí a gente te fala o que faz sentido, sem compromisso.</p>
     <div class="acts rv"><a class="btn on-dark" href="https://wa.me/5531984783473" target="_blank" rel="noopener">Chamar no WhatsApp <span aria-hidden="true">→</span></a><a class="lnk" href="https://instagram.com/studioinside.co" target="_blank" rel="noopener">@studioinside.co</a></div>
   </div>
